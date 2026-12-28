@@ -14,7 +14,7 @@ export const siteConfig = {
   operatorName: '山田健登',
   address: '請求があった場合に遅滞なく開示します',
   supportEmail: 'ymd.hude@gmail.com',
-  publicBaseUrl: 'https://personal-site-taupe-gamma.vercel.app',
+  publicBaseUrl: 'https://personal-site-ymd.pages.dev',
   portfolioUrl: 'https://ymd-portfolio-site.pages.dev/',
   updatedAt: '2026-08-13',
 } as const;

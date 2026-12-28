@@ -14,7 +14,7 @@ import { fileURLToPath } from 'node:url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
 const projectsRoot = path.resolve(root, '..');
-const LEGAL_BASE = 'https://personal-site-taupe-gamma.vercel.app';
+const LEGAL_BASE = 'https://personal-site-ymd.pages.dev';
 const SUPPORT_EMAIL = 'ymd.hude@gmail.com';
 
 function arg(flag, fallback = '') {
