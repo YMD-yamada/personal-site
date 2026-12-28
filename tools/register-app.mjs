@@ -78,9 +78,9 @@ if (apps.some((a) => a.slug === slug)) {
 }
 
 console.log('Shared store URLs:');
-console.log('  https://personal-site-taupe-gamma.vercel.app/legal/privacy/');
-console.log('  https://personal-site-taupe-gamma.vercel.app/legal/terms/');
-console.log('  https://personal-site-taupe-gamma.vercel.app/support/');
+console.log('  https://personal-site-ymd.pages.dev/legal/privacy/');
+console.log('  https://personal-site-ymd.pages.dev/legal/terms/');
+console.log('  https://personal-site-ymd.pages.dev/support/');
 
 if (url) {
   const portfolio = findPortfolioRoot(root);

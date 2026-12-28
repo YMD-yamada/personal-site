@@ -13,9 +13,9 @@ Web だけの作品をこのハブに日次同期しない。既存ストアア�
 
 ## 提出用 URL（共通）
 
-- https://personal-site-taupe-gamma.vercel.app/legal/privacy/
-- https://personal-site-taupe-gamma.vercel.app/legal/terms/
-- https://personal-site-taupe-gamma.vercel.app/support/
+- https://personal-site-ymd.pages.dev/legal/privacy/
+- https://personal-site-ymd.pages.dev/legal/terms/
+- https://personal-site-ymd.pages.dev/support/
 
 アプリ別追記: `/apps/<slug>/`
 
